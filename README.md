@@ -2,12 +2,13 @@
 ### Mechanical Engineer
 ### A self-taught python programmer
 
-- 🔭 I'm currently working on **python projects
+- 🔭 I'm currently working on 
+**python projects,
 ML projects**
 
-- 🌱 I'm currently learning **Machine Learning
-Data Visualisation
-Data Processing
+- 🌱 I'm currently learning **Machine Learning,
+Data Visualisation,
+Data Processing,
 Fast API**
 
 - 👯 I'm looking to collaborate on **Open Sourse Projects**
